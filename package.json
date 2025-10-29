@@ -1,0 +1,46 @@
+{
+  "name": "x-agent-bsc",
+  "version": "1.0.0",
+  "description": "AI-powered platform for crypto traders and creators",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^8",
+    "eslint-config-next": "15.5.4",
+    "typescript": "^5"
+  },
+  "keywords": [
+    "ai",
+    "crypto",
+    "bsc",
+    "trading",
+    "twitter",
+    "blockchain",
+    "binance-smart-chain",
+    "x402",
+    "micropayments"
+  ],
+  "author": "X Agent Team",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "homepage": "https://xagentbsc.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/x-agent-bsc"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/x-agent-bsc/issues"
+  }
+}
